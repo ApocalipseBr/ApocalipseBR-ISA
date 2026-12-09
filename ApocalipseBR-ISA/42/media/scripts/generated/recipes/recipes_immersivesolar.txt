@@ -36,6 +36,7 @@ module Base {
         }
     }
     craftRecipe MakeDIYBattery {
+        MetaRecipe = Make DIY Battery,
         timedAction = MakingElectrical,
         time = 80,
         category = Electrical,
@@ -54,6 +55,9 @@ module Base {
         }
     }
     craftRecipe MakeSolarPanel {
+        MetaRecipe = Make Solar Panel,
+        OnAddToMenu = ISA_ExpandedRecipesEnabled,
+        OnTest = ISA_ExpandedRecipesEnabled,
         category = Electrical,
         timedAction = MakingElectrical,
         time = 250,
@@ -74,6 +78,9 @@ module Base {
         }
     }
     craftRecipe MakeInverter {
+        MetaRecipe = Make Inverter,
+        OnAddToMenu = ISA_ExpandedRecipesEnabled,
+        OnTest = ISA_ExpandedRecipesEnabled,
         category = Electrical,
         timedAction = MakingElectrical,
         time = 250,

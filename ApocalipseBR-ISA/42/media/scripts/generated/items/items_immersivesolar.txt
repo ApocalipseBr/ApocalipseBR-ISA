@@ -109,7 +109,7 @@ module ISA
         ItemType	=	base:literature,
         DisplayName	=	New Advancements: Energy From The Sun,
         Icon	=	ISAMag1,
-        LearnedRecipes = PowerBank;WireCarBattery;UnWireCarBattery;Make DIY Battery;SolarPanelFlat;SolarPanelWall;SolarPanelMounted;SolarFailsafe;Make Solar Panel;Make Inverter,
+        LearnedRecipes = PowerBank;WireCarBattery;UnWireCarBattery;MakeDIYBattery;SolarPanelFlat;SolarPanelWall;SolarPanelMounted;SolarFailsafe;MakeSolarPanel;MakeInverter,
         StaticModel = Magazine,
         WorldStaticModel = ISA.SolarMagModel,
     }

@@ -2,7 +2,7 @@
 
 Project: **ApocalipseBR - Immersive Solar Arrays**. Maintainer: **Hypothetic**.
 
-Updated: **2026-11-16**. Working conventions: [AGENT.md](../AGENT.md).
+Updated: **2026-11-27**. Working conventions: [AGENT.md](../AGENT.md).
 
 ## Reports
 
@@ -21,6 +21,8 @@ Updated: **2026-11-16**. Working conventions: [AGENT.md](../AGENT.md).
 | I-003 | [Details device-list refresh](issues/I-003-device-list-refresh.md) | Correction implemented; isolated checks complete; multiplayer retest pending | 2026-11-15 |
 | I-004 | [Indoor bank falsely assumes mains power](issues/I-004-indoor-bank-false-mains-power.md) | Corrected; regression checks complete; live retest pending | 2026-11-15 |
 | I-005 | [Mixed mains and generator-dependent appliance load](issues/I-005-mixed-grid-generator-load.md) | Correction implemented; live cause traced; regression checks complete; live retest pending | 2026-11-15 |
+
+| I-006 | [ISA magazine and battery crafting](issues/I-006-magazine-battery-crafting.md) | Corrected in source; dedicated-server retest pending | 2026-11-27 |
 
 See [issue record conventions](issues/README.md). R-001 contains additional findings to extract when taking them into implementation.
 
