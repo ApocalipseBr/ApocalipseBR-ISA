@@ -42,14 +42,14 @@ module Base
             timedAction   = MakingElectrical,
             time          = 120,
             category      = Electrical,
-            SkillRequired = Electricity:3,
+            SkillRequired = Electricity:5,
             xpAward       = Electricity:75,
             ToolTip       = Tooltip_ISA_SolarFailsafe,
 
             inputs
             {
                 item 1 tags[Screwdriver] mode:keep flags[MayDegradeLight],
-                item 2 [Base.ElectricWire],
+                item 8 [Base.ElectricWire],
                 item 1 [Base.Remote],
                 item 4 [ISA.WiredCarBattery],
             }

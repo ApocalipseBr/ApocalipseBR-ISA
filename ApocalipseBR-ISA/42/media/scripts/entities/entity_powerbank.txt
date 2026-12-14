@@ -42,18 +42,18 @@ module Base
             timedAction   = MakingElectrical,
             time          = 900,
             category      = Electrical,
-            SkillRequired = Electricity:3,
-            xpAward       = Electricity:75,
+            SkillRequired = Electricity:6,
+            xpAward       = Electricity:175,
             ToolTip       = Tooltip_PowerBank,
 
             inputs
             {
                 item 1 tags[Screwdriver] mode:keep flags[MayDegradeLight],
                 item 1 [ISA.ISAInverter],
-                item 3 [Base.ElectricWire],
-                item 6 [Base.ElectronicsScrap],
-                item 4 [Base.MetalBar],
-                item 4 [Base.Screws],
+                item 15 [Base.ElectricWire],
+                item 10 [Base.ElectronicsScrap],
+                item 8 [Base.MetalBar],
+                item 16 [Base.Screws],
                 item 5 [Base.SmallSheetMetal],
             }
         }
